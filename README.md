@@ -10,7 +10,7 @@
 
 ˗ˏˋ **Pronouns**: ANY
 
-˗ˏˋ **Sexuality**: Bisexual
+˗ˏˋ **Sexuality**: Asexual
 
 ˗ˏˋ **Ethnicity**: Han-Dai （ 汉傣族 ）
 
