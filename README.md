@@ -10,7 +10,7 @@
 
 ˗ˏˋ **Pronouns**: ANY
 
-˗ˏˋ **Sexuality**: Asexual
+˗ˏˋ **Sexuality**: Biromantic Ace
 
 ˗ˏˋ **Ethnicity**: Han-Dai （ 汉傣族 ）
 
