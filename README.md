@@ -47,8 +47,8 @@
    ### [! 新 ?](https://ethnic.atabook.org/) [! Passprt ?](https://passportdex.com/ov4l)
     [ﾒ Disc ﾒ](https://discord.com/users/.o_val) [ Telegr ﾒ](https://t.me/OvalT1n_e) [ LINE ﾒ](https://line.me/ti/p/Bcj6dNLegy)
 
-⋆⁺₊⋆ ━━━━━━━━⊱ 𓉸ྀི ⊰━━━━━━━━ ⋆⁺₊⋆
+⋆⁺₊⋆ ━━━━━━━━━⊱ 𓉸ྀི ⊰━━━━━━━━ ⋆⁺₊⋆
 
-![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/c5691a51ed334e89c3321d88a7e38ca8.jpg)
+![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/beb094ee06932b69b143f11f18f72dd2.jpg)
  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/divider-header.gif)
      
