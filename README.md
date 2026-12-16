@@ -1,4 +1,5 @@
   ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/divider-header.gif)
+  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/c5691a51ed334e89c3321d88a7e38ca8.jpg)
 # 𓍯INTRODUCTION;
 
 ## ⌕ Preferred Names: OVAL/OVALTINE/HUI  ๋࣭ ⭑
