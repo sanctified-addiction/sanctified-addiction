@@ -23,7 +23,7 @@
   
 - A Student ⚞`⎚⩊⎚´⚟ ..as well.
   
-  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/dazai-osamu-osamu-dazai.gif)
+  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/b0f1004022f586453f7d1108a33165d2_1.jpg)
   .˚⊹. ࣪☠︎︎ ⊹˚.
 ### ꪜ _LIKES/INTERESTS:_
 - Designing characters & Listening To Music (Any Kinds)
@@ -47,8 +47,7 @@
    ### [! 新 ?](https://ethnic.atabook.org/) [! Passprt ?](https://passportdex.com/ov4l)
     [ﾒ Disc ﾒ](https://discord.com/users/.o_val) [ Telegr ﾒ](https://t.me/OvalT1n_e) [ LINE ﾒ](https://line.me/ti/p/Bcj6dNLegy)
 
-⋆⁺₊⋆ ━━━━━━━━━⊱ 𓉸ྀི ⊰━━━━━━━━ ⋆⁺₊⋆
-
+"Meow."
 ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/beb094ee06932b69b143f11f18f72dd2.jpg)
  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/divider-header.gif)
      
