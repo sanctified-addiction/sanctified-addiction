@@ -52,7 +52,7 @@
 "Meow."
 ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/beb094ee06932b69b143f11f18f72dd2.jpg)
 
-___♡  All-Time Comfort Characters:___ Osamu Dazai, Aventurine {Kakavasha}
+___♡  All-Time Comfort Characters:___ Osamu Dazai, Aventurine {Kakavasha}, Kohaku Oukawa
 
  ![image](https://github.com/sanctified-addiction/sanctified-addiction/blob/main/divider-header.gif)
      
